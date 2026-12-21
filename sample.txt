@@ -1,0 +1,3 @@
+Welcome to Python File Handling!
+This is my Python and Bash assignment.
+I am learning how to write data into files.
